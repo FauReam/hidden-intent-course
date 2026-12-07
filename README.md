@@ -29,7 +29,7 @@ EM 检测目标是 **misaligned behaviour**，不是未经信念验证就声称�
 | [paper/](paper/) | NeurIPS 2025 格式的复现报告（英文，随结果补充） |
 | [present/](present/) | 初始演讲 HTML 界面：中间窗口展示论文 PDF 并随场景自动滚动；双击 `index.html` 即可用，按 S 出中文讲稿 |
 | [present2/](present2/) | 中期演讲 HTML（13 场景）+ 全英文 `script.html` 讲稿 + `assets/terminals/` 真实记录白底终端截图；`em_demo.html` 仅保留为可选研究工具，不是课堂依赖 |
-| [present3/](present3/) | 期末演讲 HTML 界面（10 场景：因果干预、Taboo 藏词、监控器演示）+ `script.html` 讲稿 + `monitor.html` Hidden-Intent Monitor 现场演示页 |
+| [present3/](present3/) | 期末白底大字 HTML（10 场景、9:30；框架后第 4 页立即展示真实生成，第 5–6 页只讲监测目标与证据意义，第 7 页数据汇总，第 8–10 页验证、重播和总结；不重复前两次算法推导；图内标签至少为原字号 3 倍、正文至少 2 倍）+ 全英文 `script.html`（数据 1:50，占 19.3%）+ 白底 `monitor.html` 保存记录重播页；不加载模型、不冒充现场生成 |
 
 ## 中期展示：真实实验的白底终端证据
 
